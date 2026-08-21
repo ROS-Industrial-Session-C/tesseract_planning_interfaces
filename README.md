@@ -3,7 +3,17 @@
 This repository contains structured ROS 2 interfaces for Tesseract planning:
 
 - `tesseract_planning_instruction_msgs`: planning instructions and waypoints
+
+maps [command language](https://github.com/tesseract-robotics/tesseract_planning/tree/master/command_language/src) to ROS msgs
+
+
 - `tesseract_planning_profile_msgs`: typed planner profile configuration
+
+maps [trajopt profile](https://github.com/tesseract-robotics/tesseract_planning/tree/master/motion_planners/trajopt/include/tesseract/motion_planners/trajopt/profile) to ROS msgs
+
+
+Next steps: add other motion planners profile
+
 - `tesseract_planning_interfaces`: metapackage for both interface packages
 
 ## Using the messages
