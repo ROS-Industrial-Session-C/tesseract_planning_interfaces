@@ -1,0 +1,17 @@
+# Structured planning goal.
+PlanningRequest request
+---
+# Structured planning result.
+PlanningResponse response
+---
+# The server is validating and converting the request.
+string STAGE_VALIDATING=validating
+
+# The Task Composer pipeline is running.
+string STAGE_PLANNING=planning
+
+# The server is converting the planner output into the response.
+string STAGE_CONVERTING_RESULT=converting_result
+
+# Current server stage. It is one of the constants above.
+string current_stage
