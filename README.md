@@ -11,10 +11,9 @@ maps [command language](https://github.com/tesseract-robotics/tesseract_planning
 
 maps [trajopt profile](https://github.com/tesseract-robotics/tesseract_planning/tree/master/motion_planners/trajopt/include/tesseract/motion_planners/trajopt/profile) to ROS msgs
 
-
 Next steps: add other motion planners profile
 
-- `tesseract_planning_interfaces`: metapackage for both interface packages
+- `tesseract_planning_interfaces`: message-only metapackage for the instruction and profile interfaces
 
 ## Using the messages
 
