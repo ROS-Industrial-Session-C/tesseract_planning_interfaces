@@ -1,0 +1,4 @@
+
+WaypointPoly waypoint
+ManipulatorInfo manipulator_info
+string profile

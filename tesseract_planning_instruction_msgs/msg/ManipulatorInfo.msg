@@ -1,0 +1,3 @@
+string manipulator
+string working_frame
+string tcp_frame
