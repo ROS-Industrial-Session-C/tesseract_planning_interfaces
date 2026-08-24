@@ -1,6 +1,6 @@
 string waypoint_name
 
-builtin_interfaces/Time time
+builtin_interfaces/Duration time_from_start
 
 string[] joint_names
 float64[] position
