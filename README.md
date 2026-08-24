@@ -15,6 +15,14 @@ Next steps: add other motion planners profile
 
 - `tesseract_planning_interfaces`: message-only metapackage for the instruction and profile interfaces
 
+## SysML v2 model
+
+[WIP]
+
+The [`model`](model/README.md) directory will contain a SysML v2 representation of
+all messages, services, and actions in this repository, together with focused
+views for generating structural diagrams.
+
 ## Using the messages
 
 C++:
