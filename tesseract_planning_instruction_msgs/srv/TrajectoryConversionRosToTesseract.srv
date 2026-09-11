@@ -1,0 +1,20 @@
+# Planned executable trajectory.
+trajectory_msgs/JointTrajectory trajectory
+
+# Environment joint state captured when planning started.
+tesseract_msgs/StringDoublePair[] initial_state
+
+# Namespace of the Tesseract monitor used by Workbench.
+string monitor_namespace
+
+# Human-readable trajectory description.
+string description
+---
+# True when the request was converted successfully.
+bool successful
+
+# Human-readable success or validation message.
+string status_message
+
+# Complete trajectory for the native Tesseract Workbench input.
+tesseract_msgs/Trajectory trajectory

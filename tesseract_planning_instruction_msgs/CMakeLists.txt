@@ -26,6 +26,7 @@ set(message_files
 set(service_files
   "srv/InstructionConversionRosToTesseract.srv"
   "srv/InstructionConversionTesseractToRos.srv"
+  "srv/TrajectoryConversionRosToTesseract.srv"
 )
 
 set(action_files
