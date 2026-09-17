@@ -21,6 +21,23 @@ set(message_files
   "msg/TrajOptDefaultCompositeProfile.msg"
   "msg/TrajOptDefaultMoveProfile.msg"
   "msg/TrajOptJointWaypointConfig.msg"
+  "msg/ompl/BiTRRTConfigurator.msg"
+  "msg/ompl/BKPIECE1Configurator.msg"
+  "msg/ompl/ESTConfigurator.msg"
+  "msg/ompl/KPIECE1Configurator.msg"
+  "msg/ompl/LazyPRMstarConfigurator.msg"
+  "msg/ompl/LBKPIECE1Configurator.msg"
+  "msg/ompl/OMPLPlannerConfiguratorPoly.msg"
+  "msg/ompl/OMPLRealVectorMoveProfile.msg"
+  "msg/ompl/OMPLSolverConfig.msg"
+  "msg/ompl/PRMConfigurator.msg"
+  "msg/ompl/PRMstarConfigurator.msg"
+  "msg/ompl/RRTConfigurator.msg"
+  "msg/ompl/RRTConnectConfigurator.msg"
+  "msg/ompl/RRTstarConfigurator.msg"
+  "msg/ompl/SBLConfigurator.msg"
+  "msg/ompl/SPARSConfigurator.msg"
+  "msg/ompl/TRRTConfigurator.msg"
 )
 
 rosidl_generate_interfaces(${PROJECT_NAME}
