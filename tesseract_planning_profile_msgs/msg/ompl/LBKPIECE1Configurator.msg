@@ -1,8 +1,8 @@
 # Max motion added to tree.
-float64 range
+float64[<=1] range  # Tesseract default 0.0
 
 # Fraction of time focused on boarder (0.0,1.].
-float64 border_fraction
+float64[<=1] border_fraction  # Tesseract default 0.9
 
 # Accept partially valid moves above fraction.
-float64 min_valid_path_fraction
+float64[<=1] min_valid_path_fraction  # Tesseract default 0.5
