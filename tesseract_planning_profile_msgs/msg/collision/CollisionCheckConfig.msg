@@ -25,16 +25,16 @@ uint8 EXIT_ONE_PER_STEP=1
 uint8 EXIT_ALL=2
 
 # Controls which contact data the evaluator calculates and returns.
-ContactRequest contact_request
+ContactRequest[<=1] contact_request
 
 # Collision evaluator; defaults to EVALUATOR_DISCRETE.
-uint8 evaluator_type 1
+uint8[<=1] evaluator_type  # Tesseract default 1
 
 # Maximum interpolation segment length for LVS evaluator modes.
-float64 longest_valid_segment_length 0.005
+float64[<=1] longest_valid_segment_length  # Tesseract default 0.005
 
 # Program-check mode; defaults to PROGRAM_ALL.
-uint8 check_program_mode 0
+uint8[<=1] check_program_mode  # Tesseract default 0
 
 # Exit behavior; defaults to EXIT_FIRST.
-uint8 exit_condition 0
+uint8[<=1] exit_condition  # Tesseract default 0

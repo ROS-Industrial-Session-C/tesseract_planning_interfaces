@@ -19,11 +19,11 @@ uint8 ACM_OR=3
 float64[<=1] default_margin
 
 # Selects how pair_margins modifies the existing table.
-uint8 pair_margin_override_type
+uint8[<=1] pair_margin_override_type
 CollisionMarginPair[] pair_margins
 
 # Selects how allowed_collisions modifies the existing validator.
-uint8 acm_override_type
+uint8[<=1] acm_override_type
 AllowedCollisionEntry[] allowed_collisions
 
 # Enable or disable named collision objects; omitted objects are unchanged.

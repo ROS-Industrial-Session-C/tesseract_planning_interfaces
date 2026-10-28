@@ -8,16 +8,16 @@ uint8 TEST_ALL=2
 uint8 TEST_LIMITED=3
 
 # Contact collection strategy; defaults to TEST_ALL.
-uint8 test_type 2
+uint8[<=1] test_type  # Tesseract default 2
 
 # Calculate penetration details for intersecting objects.
-bool calculate_penetration true
+bool[<=1] calculate_penetration  # Tesseract default true
 
 # Calculate separation distance within the contact threshold.
-bool calculate_distance true
+bool[<=1] calculate_distance  # Tesseract default true
 
 # Used only with TEST_LIMITED; must be positive in that mode.
-int64 contact_limit 0
+int64[<=1] contact_limit  # Tesseract default 0
 
 # Tesseract's executable ContactResultValidator callback is intentionally
 # server-side and is not represented in this message.
